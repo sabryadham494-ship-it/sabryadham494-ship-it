@@ -1,16 +1,22 @@
 ![ZeroHero](ZeroHero-banner.png)
 
+<p align="center"><strong>System Administration &nbsp; • &nbsp; Cybersecurity &nbsp; • &nbsp; Networking</strong></p>
+
 <div dir="rtl">
 
 أهلًا، أنا **ZeroHero** 👋
 
-لما جهاز يبطّأ فجأة، أول سؤال بييجي في بالي هو «إيه اللي شغّال في الخلفية؟». ولو لقيت محاولات دخول كتير على جهاز، بيهمّني أعرف إذا كان حد قدر يدخل فعلًا وإمتى. عشان كده عملت الأداتين دول لويندوز، وكتبت لكل واحدة شرح بالعربي والإنجليزي.
+هنا بنشر أدوات بعملها عشان تسهّل شغل إدارة الأنظمة والأمن السيبراني والشبكات. بحب أبدأ بسؤال بسيط زي «إيه اللي بيشتغل لوحده مع بداية ويندوز؟» أو «هل حد قدر يدخل على الجهاز بعد كل محاولات الدخول الفاشلة دي؟».
+
+هتلاقي مع كل أداة شرح بالعربي والإنجليزي وصورة للواجهة، عشان تعرف قبل ما تحمّلها إذا كانت هتفيدك.
 
 </div>
 
-When a PC slows down, I want to know what’s running in the background. When I see a string of failed Remote Desktop logins, I want to know if anyone got in. I built these two Windows tools to help me check.
+I build tools for system administration, cybersecurity and networking. Most of my ideas start with a question. What runs when Windows starts? Did anyone get in after all those failed sign-ins?
 
-## Windows tools · أدوات ويندوز
+Each project includes a screenshot and a guide in Arabic and English so you can see what it does before downloading it.
+
+## Available tools · الأدوات المتاحة
 
 | [Hero Watch](https://github.com/sabryadham494-ship-it/Hero-Watch) | [Hero RDP](https://github.com/sabryadham494-ship-it/Hero-RDP) |
 | :--- | :--- |
