@@ -25,6 +25,15 @@ Each project includes a screenshot and a guide in Arabic and English so you can 
 | Check processes, files and startup entries for signs of cryptomining. Review the evidence before quarantining a file. | Compare failed logins with recorded connections for each IP. See which accounts appeared and when. |
 | [الدليل · Guide](https://github.com/sabryadham494-ship-it/Hero-Watch#readme) · [تحميل · Download EXE](https://github.com/sabryadham494-ship-it/Hero-Watch/releases/latest/download/HeroWatch.exe) | [الدليل · Guide](https://github.com/sabryadham494-ship-it/Hero-RDP#readme) · [تحميل · Download EXE](https://github.com/sabryadham494-ship-it/Hero-RDP/releases/latest/download/HeroRDP.exe) |
 
+## Hero Tools 1.0
+
+| Windows x64 | الاستخدام | Download · تحميل |
+|---|---|---|
+| [Hero LogView](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-logview) · Review Windows errors | مراجعة أخطاء ويندوز | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.0.0/HeroLogView.exe) |
+| [Hero Patch](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-patch) · Check missing updates | فحص تحديثات ويندوز | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.0.0/HeroPatch.exe) |
+| [Hero Backup](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-backup) · Back up and restore folders | نسخ المجلدات واسترجاعها | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.0.0/HeroBackup.exe) |
+| [Hero Disk](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-disk) · Find large and duplicate files | معرفة الملفات الكبيرة والمكررة | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.0.0/HeroDisk.exe) |
+
 **Windows x64** · One EXE per tool. No separate .NET installation. Start normally and elevate only when needed.
 
 كل أداة ملف واحد. افتحها عادي، واختار تشغيل كمسؤول بس لو محتاج صلاحيات أوسع.
@@ -39,4 +48,4 @@ Each project includes a screenshot and a guide in Arabic and English so you can 
 
 Tell me which Windows version you’re using, what you clicked and what happened next. Please hide usernames, IP addresses and private details in screenshots.
 
-[Hero Watch issues](https://github.com/sabryadham494-ship-it/Hero-Watch/issues) · [Hero RDP issues](https://github.com/sabryadham494-ship-it/Hero-RDP/issues)
+[Hero Watch issues](https://github.com/sabryadham494-ship-it/Hero-Watch/issues) · [Hero RDP issues](https://github.com/sabryadham494-ship-it/Hero-RDP/issues) · [Hero Tools issues](https://github.com/sabryadham494-ship-it/Hero-Tools/issues)
