@@ -25,11 +25,11 @@ Each project includes a screenshot and a guide in Arabic and English so you can 
 | Check processes, files and startup entries for signs of cryptomining. Review the evidence before quarantining a file. | Compare failed logins with recorded connections for each IP. See which accounts appeared and when. |
 | [الدليل · Guide](https://github.com/sabryadham494-ship-it/Hero-Watch#readme) · [تحميل · Download EXE](https://github.com/sabryadham494-ship-it/Hero-Watch/releases/latest/download/HeroWatch.exe) | [الدليل · Guide](https://github.com/sabryadham494-ship-it/Hero-RDP#readme) · [تحميل · Download EXE](https://github.com/sabryadham494-ship-it/Hero-RDP/releases/latest/download/HeroRDP.exe) |
 
-## Hero Tools 1.1
+## Hero Tools
 
 | Windows x64 | الاستخدام | Download · تحميل |
 |---|---|---|
-| [Hero Disk](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-disk) · Explore folder sizes and duplicates | أحجام المجلدات والملفات المكررة | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroDisk.exe) |
+| [Hero Disk 1.2](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-disk) · Folder tree, treemap and Recycle Bin | شجرة المجلدات وخريطة المساحة وسلة المحذوفات | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.2.0/HeroDisk.exe) |
 | [Hero CertWatch](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-certwatch) · Check HTTPS and local certificates | فحص شهادات المواقع والجهاز | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroCertWatch.exe) |
 | [Hero Change](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-change) · Compare Windows snapshots | مقارنة البرامج والخدمات وبدء التشغيل | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroChange.exe) |
 | [Hero Shield](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-shield) · Review nine Windows settings | مراجعة ٩ إعدادات أمان | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroShield.exe) |
@@ -37,7 +37,7 @@ Each project includes a screenshot and a guide in Arabic and English so you can 
 | [Hero Patch](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-patch) · Check missing updates | فحص تحديثات ويندوز | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroPatch.exe) |
 | [Hero Backup](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-backup) · Back up and restore folders | نسخ المجلدات واسترجاعها | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroBackup.exe) |
 
-[الصور وشرح الاستخدام · Screenshots and guides](https://github.com/sabryadham494-ship-it/Hero-Tools#readme) · [SHA-256](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/SHA256SUMS.txt)
+[الصور وشرح الاستخدام · Screenshots and guides](https://github.com/sabryadham494-ship-it/Hero-Tools#readme) · [SHA-256 · Disk 1.2](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.2.0/SHA256SUMS.txt) · [SHA-256 · Other tools 1.1](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/SHA256SUMS.txt)
 
 **Windows x64** · One EXE per tool. No separate .NET installation. Start normally and elevate only when needed.
 
