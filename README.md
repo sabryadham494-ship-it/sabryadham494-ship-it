@@ -18,14 +18,16 @@ Each project includes a screenshot and a guide in Arabic and English so you can 
 
 ## Available tools · الأدوات المتاحة
 
-| [Hero Watch](https://github.com/sabryadham494-ship-it/Hero-Watch) | [Hero RDP](https://github.com/sabryadham494-ship-it/Hero-RDP) |
+| [Hero Watch 7.0](https://github.com/sabryadham494-ship-it/Hero-Watch) | [Hero RDP 4.0](https://github.com/sabryadham494-ship-it/Hero-RDP) |
 | :--- | :--- |
 | [![Hero Watch — sample scan results](watch.png)](https://github.com/sabryadham494-ship-it/Hero-Watch) | [![Hero RDP — example connection history](rdp.png)](https://github.com/sabryadham494-ship-it/Hero-RDP) |
 | لو شاكك إن فيه برنامج تعدين على جهازك، راجع العمليات والملفات والبرامج اللي بتشتغل مع بداية ويندوز. | شوف محاولات الدخول الفاشلة والاتصالات الناجحة جنب بعض لكل عنوان IP، وراجع أول وآخر اتصال. |
 | Check processes, files and startup entries for signs of cryptomining. Review the evidence before quarantining a file. | Compare failed logins with recorded connections for each IP. See which accounts appeared and when. |
-| [الدليل · Guide](https://github.com/sabryadham494-ship-it/Hero-Watch#readme) · [تحميل · Download EXE](https://github.com/sabryadham494-ship-it/Hero-Watch/blob/main/Hero-Watch.exe?raw=true) | [الدليل · Guide](https://github.com/sabryadham494-ship-it/Hero-RDP#readme) · [تحميل · Download EXE](https://github.com/sabryadham494-ship-it/Hero-RDP/blob/main/Hero-RDP.exe?raw=true) |
+| [الدليل · Guide](https://github.com/sabryadham494-ship-it/Hero-Watch#readme) · [تحميل · Download EXE](https://github.com/sabryadham494-ship-it/Hero-Watch/releases/latest/download/HeroWatch.exe) | [الدليل · Guide](https://github.com/sabryadham494-ship-it/Hero-RDP#readme) · [تحميل · Download EXE](https://github.com/sabryadham494-ship-it/Hero-RDP/releases/latest/download/HeroRDP.exe) |
 
-**Windows x64** · Both apps request administrator access. Each guide includes the file’s SHA-256 checksum.
+**Windows x64** · One EXE per tool. No separate .NET installation. Start normally and elevate only when needed.
+
+كل أداة ملف واحد. افتحها عادي، واختار تشغيل كمسؤول بس لو محتاج صلاحيات أوسع.
 
 ## واجهتك مشكلة؟ · Found a bug?
 
